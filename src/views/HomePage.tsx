@@ -19,6 +19,8 @@ interface HomePageProps {
   onOpenInquiry?: (division?: string) => void;
 }
 
+const GENLEARNING_PORTAL_URL = "https://genlearning.futureedugroup.in";
+
 const PROGRAM_IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
   "/assets/images/courses-01.jpg": { width: 300, height: 363 },
   "/assets/images/courses-02.jpg": { width: 300, height: 363 },
@@ -359,21 +361,58 @@ export const HomePage: React.FC<HomePageProps> = () => {
                           borderTop: "1px solid #f1f5f9",
                         }}
                       >
-                        <Link
-                          to={division.path}
-                          className="main-gradient-button"
-                          style={{
-                            display: "inline-flex",
-                            alignItems: "center",
-                            gap: "8px",
-                            fontSize: "14px",
-                            padding: "10px 22px",
-                            textDecoration: "none",
-                          }}
-                        >
-                          <span>Explore Vertical</span>
-                          <i className="fa fa-arrow-right"></i>
-                        </Link>
+                        {division.id === "gen-learning-solutions" ? (
+                          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+                            <a
+                              href={GENLEARNING_PORTAL_URL}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="main-gradient-button"
+                              aria-label="Open the Future Gen Learning portal"
+                              style={{
+                                display: "inline-flex",
+                                alignItems: "center",
+                                gap: "8px",
+                                fontSize: "14px",
+                                padding: "10px 22px",
+                                textDecoration: "none",
+                              }}
+                            >
+                              <span>Open GenLearning</span>
+                              <i className="fa fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <Link
+                              to={division.path}
+                              style={{
+                                display: "inline-flex",
+                                alignItems: "center",
+                                gap: "8px",
+                                fontSize: "14px",
+                                padding: "10px 12px",
+                                color: "#0284c7",
+                                textDecoration: "none",
+                              }}
+                            >
+                              <span>Program details</span>
+                            </Link>
+                          </div>
+                        ) : (
+                          <Link
+                            to={division.path}
+                            className="main-gradient-button"
+                            style={{
+                              display: "inline-flex",
+                              alignItems: "center",
+                              gap: "8px",
+                              fontSize: "14px",
+                              padding: "10px 22px",
+                              textDecoration: "none",
+                            }}
+                          >
+                            <span>Explore Vertical</span>
+                            <i className="fa fa-arrow-right"></i>
+                          </Link>
+                        )}
                       </div>
                     </div>
                   </div>

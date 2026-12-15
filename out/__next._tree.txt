@@ -6,4 +6,4 @@
 :HL["/assets/css/owl.css","style"]
 :HL["/assets/css/lightbox.css","style"]
 :HL["/assets/images/team-member-01.webp","image",{"type":"image/webp","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"RrfPL0KWTH0o68OaP8kkB"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"cHipzO_Rga4DTHyMDgFzf"}
