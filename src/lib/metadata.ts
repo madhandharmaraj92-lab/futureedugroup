@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const siteName = "Future Edu Group";
-const defaultImage = "/assets/images/templatemo-eduwell.png";
+const defaultImage = "/assets/images/logos/logo_2.png";
 
 type PageMetadataOptions = {
   title: string;

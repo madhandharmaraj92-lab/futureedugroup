@@ -2,33 +2,56 @@
 
 import React from "react";
 import { Breadcrumbs } from "../components/Breadcrumbs";
+import { Link } from "../components/Link";
 import { SEO } from "../components/SEO";
+import { GENLEARNING_PORTAL_URL } from "../data/siteData";
 
 const galleryItems = [
-  { src: "/assets/images/courses-01.jpg", alt: "Students learning together" },
   {
-    src: "/assets/images/courses-02.jpg",
-    alt: "Learning and career preparation",
+    src: "/assets/images/gallery-gen-learning.png",
+    alt: "Gen Learning student illustration",
+    title: "Gen Learning",
+    description: "Explore the student learning application.",
+    category: "LEARNING APP",
+    fit: "contain",
+    link: GENLEARNING_PORTAL_URL,
+    linkText: "Open Gen Learning",
+    external: true,
   },
-  { src: "/assets/images/courses-03.jpg", alt: "Education program experience" },
   {
-    src: "/assets/images/courses-04.jpg",
-    alt: "Future-ready student learning",
+    src: "/assets/images/gallery-aptitude-exam.webp",
+    alt: "Illustration of a student taking an exam on a laptop",
+    title: "Aptitude exams",
+    description: "Discover the school learning and assessment program.",
+    category: "ONLINE EXAM",
+    fit: "cover",
+    link: "/gen-learning-solutions",
+    linkText: "Explore school programs",
+    external: false,
   },
   {
-    src: "/assets/images/team-member-01.jpg",
-    alt: "Student support and guidance",
+    src: "/assets/images/gallery-science.png",
+    alt: "Illustration of students learning science with a teacher",
+    title: "Science learning",
+    description: "Building strong foundations in school.",
+    category: "SCHOOL FOUNDATION",
+    fit: "cover",
   },
-  { src: "/assets/images/team-member-02.jpg", alt: "Career mentoring session" },
-  { src: "/assets/images/team-member-03.jpg", alt: "Education community" },
-  { src: "/assets/images/team-member-04.jpg", alt: "Student success journey" },
-];
+  {
+    src: "/assets/images/gallery-mentoring.png",
+    alt: "Illustration of a student talking with an academic mentor",
+    title: "Academic guidance",
+    description: "Supporting students as they plan their next step.",
+    category: "STUDENT GUIDANCE",
+    fit: "cover",
+  },
+] as const;
 
 export const StudentGalleryPage: React.FC = () => (
   <main>
     <SEO
       title="Student Gallery | Future Edu Group"
-      description="Explore learning, mentoring, and student-success moments from Future Edu Group."
+      description="Explore illustrative images representing the learning programs offered by Future Edu Group."
       canonicalPath="/student-gallery"
     />
     <Breadcrumbs
@@ -36,47 +59,30 @@ export const StudentGalleryPage: React.FC = () => (
       subtitle="Learning Moments"
       title="Student Gallery"
     />
-    <section style={{ padding: "80px 0", background: "#fff" }}>
+    <section className="student-gallery" aria-labelledby="student-gallery-heading">
       <div className="container">
-        <div className="row">
-          <div className="col-lg-8 offset-lg-2 text-center">
-            <div className="section-heading">
-              <h6>Our Community</h6>
-              <h4>
-                Learning, Growth &amp; <em>Success</em>
-              </h4>
-              <p>
-                A glimpse into the learning journeys and student-support
-                experiences across Future Edu Group.
-              </p>
-            </div>
-          </div>
+        <div className="student-gallery-heading">
+          <span>LEARNING AT FUTURE EDU</span>
+          <h2 id="student-gallery-heading">Explore learning, <em>practice and progress.</em></h2>
+          <p>Discover Gen Learning, aptitude exams and academic support through these illustrative images.</p>
         </div>
-        <div className="row">
+        <div className="student-gallery-grid">
           {galleryItems.map((item) => (
-            <div key={item.src} className="col-lg-3 col-md-6 mb-4">
-              <div
-                className="gallery-card"
-                style={{
-                  overflow: "hidden",
-                  borderRadius: "16px",
-                  background: "#f8fafc",
-                  border: "1px solid #e2e8f0",
-                  boxShadow: "0 8px 22px rgba(15, 23, 42, 0.06)",
-                }}
-              >
-                <img
-                  src={item.src}
-                  alt={item.alt}
-                  style={{
-                    width: "100%",
-                    height: "250px",
-                    objectFit: "cover",
-                    display: "block",
-                  }}
-                />
+            <article key={item.src} className="student-gallery-card">
+              <div className={`student-gallery-image${item.fit === "contain" ? " student-gallery-image-contained" : ""}`}>
+                <img src={item.src} alt={item.alt} loading="lazy" />
               </div>
-            </div>
+              <div className="student-gallery-copy">
+                <span>{item.category}</span>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+                {"link" in item && (item.external ? (
+                  <a href={item.link} target="_blank" rel="noopener noreferrer">{item.linkText} <span aria-hidden="true">→</span><span className="visually-hidden"> (opens in a new tab)</span></a>
+                ) : (
+                  <Link to={item.link}>{item.linkText} <span aria-hidden="true">→</span></Link>
+                ))}
+              </div>
+            </article>
           ))}
         </div>
       </div>

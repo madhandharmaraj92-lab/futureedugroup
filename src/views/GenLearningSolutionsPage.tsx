@@ -5,8 +5,10 @@ import { SEO } from "../components/SEO";
 import { Breadcrumbs } from "../components/Breadcrumbs";
 import { InquiryForm } from "../components/InquiryForm";
 import { AILabSimulator } from "../components/AILabSimulator";
+import { GenLearningDemos } from "../components/GenLearningDemos";
 import { getBreadcrumbSchema, getCourseSchema } from "../utils/schemaGenerator";
 import { useInquiry } from "../contexts/InquiryContext";
+import { GENLEARNING_PORTAL_URL, SITE_CONFIG } from "../data/siteData";
 
 interface GenLearningSolutionsPageProps {
   onOpenInquiry?: (division?: string) => void;
@@ -17,7 +19,7 @@ export const GenLearningSolutionsPage: React.FC<
 > = () => {
   const onOpenInquiry = useInquiry();
   const breadcrumbs = [
-    { name: "Future Gen Learning Solutions", path: "/gen-learning-solutions" },
+    { name: "Future Gen Classes", path: "/gen-learning-solutions" },
   ];
 
   const pageSchema = [
@@ -25,12 +27,12 @@ export const GenLearningSolutionsPage: React.FC<
     getCourseSchema(
       "IIT Foundation Program & Books",
       "Strong Foundations Today. Competitive Success Tomorrow. Comprehensive academic foundation for Mathematics, Physics, Chemistry, and Biology.",
-      "Future Gen Learning Solutions",
+      "Future Gen Classes",
     ),
     getCourseSchema(
       "AI-Based English Language Lab",
       "Learn English. Speak Confidently. Communicate Globally. Interactive AI-powered speech recognition, pronunciation, and language practice.",
-      "Future Gen Learning Solutions",
+      "Future Gen Classes",
     ),
   ];
 
@@ -71,11 +73,11 @@ export const GenLearningSolutionsPage: React.FC<
   return (
     <main>
       <SEO
-        title="Future Gen Learning Solutions | Empowering Schools. Enhancing Learning. Preparing Future-Ready Students."
-        description="Future Gen Learning Solutions provides K-12 school solutions: IIT Foundation Program & Books and AI-Based English Language Lab."
+        title="Future Gen Classes | Empowering Schools. Enhancing Learning. Preparing Future-Ready Students."
+        description="Future Gen Classes provides K-12 school solutions: IIT Foundation Program & Books and AI-Based English Language Lab."
         canonicalPath="/gen-learning-solutions"
         keywords={[
-          "Future Gen Learning Solutions",
+          "Future Gen Classes",
           "IIT Foundation Program and Books",
           "AI-Based English Language Lab",
           "School Educational Solutions",
@@ -88,8 +90,10 @@ export const GenLearningSolutionsPage: React.FC<
       <Breadcrumbs
         items={breadcrumbs}
         subtitle="Empowering Schools. Enhancing Learning. Preparing Future-Ready Students."
-        title="Future Gen Learning Solutions"
+        title="Future Gen Classes"
       />
+
+      <GenLearningDemos />
 
       {/* Intro Hero for Schools */}
       <section style={{ padding: "80px 0", background: "#fff" }}>
@@ -118,7 +122,7 @@ export const GenLearningSolutionsPage: React.FC<
                   lineHeight: 1.3,
                 }}
               >
-                FUTURE GEN LEARNING SOLUTIONS
+                FUTURE GEN CLASSES
               </h2>
               <p
                 style={{
@@ -128,7 +132,7 @@ export const GenLearningSolutionsPage: React.FC<
                   marginBottom: "16px",
                 }}
               >
-                Future Gen Learning Solutions is an innovative education
+                Future Gen Classes is an innovative education
                 solutions provider focused on helping schools strengthen
                 academic excellence, competitive-exam readiness, English
                 communication, and technology-enabled learning.
@@ -150,7 +154,7 @@ export const GenLearningSolutionsPage: React.FC<
                   type="button"
                   onClick={() =>
                     onOpenInquiry &&
-                    onOpenInquiry("Future Gen Learning Solutions - School Demo")
+                    onOpenInquiry("Future Gen Classes - School Demo")
                   }
                   className="main-gradient-button"
                   style={{
@@ -162,6 +166,8 @@ export const GenLearningSolutionsPage: React.FC<
                 >
                   Book School Demo / Request Info
                 </button>
+                <a href={GENLEARNING_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="main-gradient-button" style={{ display: "inline-flex", alignItems: "center", padding: "12px 28px", fontSize: "14px", textDecoration: "none" }}>Open Gen Learning <span className="visually-hidden">(opens in a new tab)</span></a>
+                <a href={SITE_CONFIG.socialLinks.youtube} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", padding: "12px 8px", color: "#07549f", fontWeight: 700, fontSize: "14px", textDecoration: "none" }}>Visit our YouTube channel <span className="visually-hidden">(opens in a new tab)</span></a>
               </div>
             </div>
 
@@ -299,7 +305,7 @@ export const GenLearningSolutionsPage: React.FC<
         </div>
       </section>
 
-      {/* ABOUT FUTURE GEN LEARNING SOLUTIONS */}
+      {/* ABOUT FUTURE GEN CLASSES */}
       <section style={{ padding: "80px 0", background: "#f8fafc" }}>
         <div className="container">
           <div className="row">
@@ -307,7 +313,7 @@ export const GenLearningSolutionsPage: React.FC<
               <div className="section-heading">
                 <h6>Core Philosophy</h6>
                 <h4>
-                  ABOUT <em>FUTURE GEN LEARNING SOLUTIONS</em>
+                  ABOUT <em>FUTURE GEN CLASSES</em>
                 </h4>
               </div>
             </div>
@@ -352,7 +358,7 @@ export const GenLearningSolutionsPage: React.FC<
                     marginBottom: "24px",
                   }}
                 >
-                  Future Gen Learning Solutions works with schools to provide
+                  Future Gen Classes works with schools to provide
                   structured academic and technology-based learning solutions
                   that complement classroom education.
                 </p>
@@ -735,7 +741,7 @@ export const GenLearningSolutionsPage: React.FC<
                   marginBottom: "20px",
                 }}
               >
-                Future Gen Learning Solutions offers an AI-Based English
+                Future Gen Classes offers an AI-Based English
                 Language Lab for schools designed to provide students with
                 structured opportunities to listen, speak, practise and improve
                 their English communication.
@@ -959,9 +965,9 @@ export const GenLearningSolutionsPage: React.FC<
 
             <div className="col-lg-7">
               <InquiryForm
-                initialDivision="Future Gen Learning Solutions"
+                initialDivision="Future Gen Classes"
                 title="Request School Partnership & Demo"
-                subtitle="Future Gen Learning Solutions"
+                subtitle="Future Gen Classes"
               />
             </div>
           </div>

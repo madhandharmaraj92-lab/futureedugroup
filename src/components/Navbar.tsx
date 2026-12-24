@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Link } from "./Link";
-import { DIVISIONS, SITE_CONFIG } from "../data/siteData";
+import { DIVISIONS, GENLEARNING_PORTAL_URL, SITE_CONFIG } from "../data/siteData";
 
 interface NavbarProps {
   onOpenInquiry?: (division?: string) => void;
@@ -39,22 +39,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const isPageActive =
     pathname === "/about-us" || pathname === "/student-gallery";
-  const headerLogo =
-    pathname === "/tourism-hospitality"
-      ? "/assets/images/logos/logo_1.jpg"
-      : pathname === "/edu-solutions"
-        ? "/assets/images/logos/logo_2.png"
-        : pathname === "/gen-learning-solutions"
-          ? "/assets/images/logos/logo_3.jpg"
-          : "/assets/images/logos/logo.jpg";
-  const headerLogoAlt =
-    pathname === "/tourism-hospitality"
-      ? "Future Academy of Tourism and Hospitality Management"
-      : pathname === "/edu-solutions"
-        ? "Future Edu Solutions"
-        : pathname === "/gen-learning-solutions"
-          ? "Future Gen Learning Solutions"
-          : "Future Edu Group";
+  const headerLogo = "/assets/images/logos/logo_2.png";
+  const headerLogoAlt = "Future Edu Solutions";
 
   return (
     <header
@@ -125,17 +111,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                   </Link>
                 </li>
 
-                <li>
-                  <Link
-                    to="/tourism-hospitality"
-                    className={
-                      pathname === "/tourism-hospitality" ? "active" : ""
-                    }
-                  >
-                    Courses
-                  </Link>
-                </li>
-
                 {/* Pages Dropdown matching existing design */}
                 <li
                   className={`has-sub ${isPagesDropdownOpen ? "active" : ""}`}
@@ -161,39 +136,12 @@ export const Navbar: React.FC<NavbarProps> = ({
                   >
                     <li>
                       <Link
-                        to="/tourism-hospitality"
-                        className={
-                          pathname === "/tourism-hospitality" ? "active" : ""
-                        }
-                      >
-                        <img
-                          className="page-menu-image"
-                          src="/assets/images/courses-02.jpg"
-                          alt=""
-                          width={300}
-                          height={363}
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span>Tourism &amp; Hospitality Academy</span>
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
                         to="/edu-solutions"
                         className={
                           pathname === "/edu-solutions" ? "active" : ""
                         }
                       >
-                        <img
-                          className="page-menu-image"
-                          src="/assets/images/team-member-02.jpg"
-                          alt=""
-                          width={370}
-                          height={342}
-                          loading="lazy"
-                          decoding="async"
-                        />
+                        <i className="fa fa-graduation-cap page-menu-icon" aria-hidden="true"></i>
                         <span>Higher Education Solutions</span>
                       </Link>
                     </li>
@@ -204,16 +152,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                           pathname === "/gen-learning-solutions" ? "active" : ""
                         }
                       >
-                        <img
-                          className="page-menu-image"
-                          src="/assets/images/courses-04.jpg"
-                          alt=""
-                          width={300}
-                          height={363}
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span>Future Gen Learning Solutions</span>
+                        <i className="fa fa-book page-menu-icon" aria-hidden="true"></i>
+                        <span>Future Gen Classes</span>
                       </Link>
                     </li>
                     <li>
@@ -221,15 +161,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         to="/about-us"
                         className={pathname === "/about-us" ? "active" : ""}
                       >
-                        <img
-                          className="page-menu-image"
-                          src="/assets/images/team-member-04.jpg"
-                          alt=""
-                          width={370}
-                          height={342}
-                          loading="lazy"
-                          decoding="async"
-                        />
+                        <i className="fa fa-university page-menu-icon" aria-hidden="true"></i>
                         <span>About Us</span>
                       </Link>
                     </li>
@@ -240,15 +172,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           pathname === "/student-gallery" ? "active" : ""
                         }
                       >
-                        <img
-                          className="page-menu-image"
-                          src="/assets/images/courses-01.jpg"
-                          alt=""
-                          width={300}
-                          height={363}
-                          loading="lazy"
-                          decoding="async"
-                        />
+                        <i className="fa fa-picture-o page-menu-icon" aria-hidden="true"></i>
                         <span>Student Gallery</span>
                       </Link>
                     </li>
@@ -290,6 +214,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     Contact Us
                   </Link>
                 </li>
+                <li><a className="gen-learning-nav-button" href={GENLEARNING_PORTAL_URL} target="_blank" rel="noopener noreferrer">Gen Learning <span className="visually-hidden">(opens in a new tab)</span></a></li>
               </ul>
 
               {/* Mobile Hamburger Trigger */}

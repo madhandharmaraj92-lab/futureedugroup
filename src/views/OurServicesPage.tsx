@@ -20,15 +20,9 @@ export const OurServicesPage: React.FC = () => {
 
   const SERVICES = [
     {
-      icon: "fa-hotel",
-      title: "Vocational Hospitality & Cruise Training",
-      description:
-        "Front Office simulation, Food & Beverage service protocols, luxury housekeeping, and personality grooming for star hotels and cruise lines.",
-      link: "/tourism-hospitality",
-    },
-    {
       icon: "fa-graduation-cap",
       title: "University Degree Admissions (UG & PG)",
+      image: "/assets/images/university-admissions.png",
       description:
         "End-to-end admission counselling for BBA, BCA, B.Com, MBA, MCA and M.Com programs from UGC-DEB approved state and central universities.",
       link: "/edu-solutions",
@@ -36,6 +30,7 @@ export const OurServicesPage: React.FC = () => {
     {
       icon: "fa-briefcase",
       title: "Working Professional Degree Fast-Tracks",
+      image: "/assets/images/working-professional-study.png",
       description:
         "Flexible, work-integrated degree formats with digital study portals and weekend assistance tailored for working corporate executives.",
       link: "/edu-solutions",
@@ -43,6 +38,7 @@ export const OurServicesPage: React.FC = () => {
     {
       icon: "fa-book",
       title: "K-12 IIT Foundation Curriculum & Books",
+      image: "/assets/images/school-program-hero.png",
       description:
         "Rigorous Math, Physics, Chemistry, and Biology curriculum books with graded practice sheets for CBSE and ICSE school students (Grades 6–10).",
       link: "/gen-learning-solutions",
@@ -50,16 +46,10 @@ export const OurServicesPage: React.FC = () => {
     {
       icon: "fa-microphone",
       title: "AI-Based Interactive English Language Lab",
+      image: "/assets/images/english-language-lab.png",
       description:
         "Speech recognition software, real-time pronunciation scoring, listening modules, and teacher control consoles for partner schools.",
       link: "/gen-learning-solutions",
-    },
-    {
-      icon: "fa-users",
-      title: "Campus Recruitment & Placement Drives",
-      description:
-        "Dedicated recruitment tie-ups, resume writing bootcamps, and mock interviews ensuring high placement conversion rates.",
-      link: "/tourism-hospitality",
     },
   ];
 
@@ -67,12 +57,11 @@ export const OurServicesPage: React.FC = () => {
     <main>
       <SEO
         title="Our Educational Services & Solutions | Future Edu Group"
-        description="Explore the full spectrum of educational services provided by Future Edu Group: Hospitality training, University admissions, Working executive degrees, IIT Foundation books, and AI Language Labs."
+        description="Explore the full spectrum of educational services provided by Future Edu Group: university admissions, working professional degrees, IIT Foundation books, and AI Language Labs."
         canonicalPath="/our-services"
         keywords={[
           "Future Edu Group Services",
           "Education Services Hyderabad",
-          "Hospitality Training Services",
           "University Admission Services",
           "Language Lab Setup India",
         ]}
@@ -122,7 +111,7 @@ export const OurServicesPage: React.FC = () => {
                     >
                       <div>
                         <img
-                          src={`/assets/images/${idx % 2 === 0 ? `courses-0${(idx % 4) + 1}.jpg` : `team-member-0${(idx % 5) + 1}.jpg`}`}
+                          src={s.image}
                           alt=""
                           style={{
                             width: "100%",

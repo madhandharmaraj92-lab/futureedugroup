@@ -24,7 +24,7 @@ export interface DivisionInfo {
 export interface ProgramItem {
   id: string;
   title: string;
-  division: "tourism" | "higher-ed" | "k12";
+  division: "higher-ed" | "k12";
   duration: string;
   mode: string;
   certification: string;

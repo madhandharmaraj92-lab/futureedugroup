@@ -26,7 +26,7 @@ export const AboutUsPage: React.FC = () => {
           "About Future Edu Group",
           "Education Leadership India",
           "Future Edu Group Vision and Mission",
-          "Hospitality and Higher Education Partners",
+          "Higher Education and School Partners",
         ]}
         schema={pageSchema}
       />
@@ -154,7 +154,7 @@ export const AboutUsPage: React.FC = () => {
                     }}
                   >
                     To be India's most trusted integrated educational group
-                    across vocational hospitality, higher education, and K-12
+                    across higher education and K-12
                     STEM.
                   </p>
                 </div>
@@ -163,8 +163,8 @@ export const AboutUsPage: React.FC = () => {
 
             <div className="col-lg-6">
               <img
-                src="/assets/images/about-left-image.png"
-                alt="Future Edu Group Campus & Team"
+                src="/assets/images/about-education.png"
+                alt="Illustration of a teacher and students discussing books"
                 style={{
                   width: "100%",
                   borderRadius: "18px",

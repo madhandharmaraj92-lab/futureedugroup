@@ -9,19 +9,25 @@ import {
   TESTIMONIALS,
   FAQS,
   SITE_CONFIG,
+  GENLEARNING_PORTAL_URL,
 } from "../data/siteData";
 import { getOrganizationSchema, getFAQSchema } from "../utils/schemaGenerator";
 import { InquiryForm } from "../components/InquiryForm";
 import { PageHeroCarousel } from "../components/PageHeroCarousel";
+import { GenLearningDemos } from "../components/GenLearningDemos";
 import { useInquiry } from "../contexts/InquiryContext";
 
 interface HomePageProps {
   onOpenInquiry?: (division?: string) => void;
 }
 
-const GENLEARNING_PORTAL_URL = "https://genlearning.futureedugroup.in";
-
 const PROGRAM_IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  "/assets/images/program-foundation.png": { width: 1533, height: 1026 },
+  "/assets/images/program-english.png": { width: 1536, height: 1024 },
+  "/assets/images/program-undergraduate.png": { width: 1672, height: 941 },
+  "/assets/images/program-postgraduate.png": { width: 1672, height: 941 },
+  "/assets/images/university-admissions.png": { width: 1672, height: 941 },
+  "/assets/images/working-professional-study.png": { width: 1672, height: 941 },
   "/assets/images/courses-01.jpg": { width: 300, height: 363 },
   "/assets/images/courses-02.jpg": { width: 300, height: 363 },
   "/assets/images/courses-03.jpg": { width: 300, height: 363 },
@@ -101,13 +107,10 @@ export const HomePage: React.FC<HomePageProps> = () => {
     <main>
       <SEO
         title="Future Edu Group | Learn. Experience. Explore. Build a Global Career."
-        description="Future Edu Group powers world-class Tourism & Hospitality education, Higher Education degree admissions (UG/PG), and K-12 school solutions including IIT Foundation books and AI English Language Labs."
+        description="Future Edu Group supports higher education admissions and school learning with foundation programs and English language labs."
         canonicalPath="/"
         keywords={[
           "Future Edu Group",
-          "Tourism and Hospitality Academy",
-          "Hotel Management Admissions",
-          "Cruise Careers Training",
           "Higher Education Solutions",
           "UG PG Admissions for Working Professionals",
           "IIT Foundation Books",
@@ -117,6 +120,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
       />
 
       <PageHeroCarousel variant="home" />
+      <GenLearningDemos />
 
       <section
         className="home-partners-section"
@@ -237,7 +241,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
         </div>
       </section>
 
-      {/* ***** Three Flagship Divisions Section ***** */}
+      {/* ***** Education Programs Section ***** */}
       <section
         className="our-courses home-section-pattern home-pattern-one"
         id="divisions"
@@ -249,12 +253,10 @@ export const HomePage: React.FC<HomePageProps> = () => {
               <div className="section-heading">
                 <h6>Specialized Verticals</h6>
                 <h4>
-                  Our Three Distinct <em>Educational Pillars</em>
+                  Our <em>Educational Programs</em>
                 </h4>
                 <p>
-                  Designed to serve students aspiring for global careers,
-                  professionals seeking higher degrees, and forward-thinking
-                  schools.
+                  Supporting students, working professionals and schools at every step of learning.
                 </p>
               </div>
             </div>
@@ -262,7 +264,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
             <div className="col-lg-12">
               <div className="row">
                 {DIVISIONS.map((division) => (
-                  <div key={division.id} className="col-lg-4 col-md-6 mb-4">
+                  <div key={division.id} className="col-lg-6 col-md-6 mb-4">
                     <div
                       className="service-item"
                       style={{
@@ -654,9 +656,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
                           >
                             <Link
                               to={
-                                PROGRAMS[activeTab].division === "tourism"
-                                  ? "/tourism-hospitality"
-                                  : PROGRAMS[activeTab].division === "higher-ed"
+                                PROGRAMS[activeTab].division === "higher-ed"
                                     ? "/edu-solutions"
                                     : "/gen-learning-solutions"
                               }
@@ -712,16 +712,11 @@ export const HomePage: React.FC<HomePageProps> = () => {
                 <div className="row align-items-center">
                   <div className="col-lg-5 text-center mb-4 mb-lg-0">
                     <picture>
-                      <source
-                        type="image/webp"
-                        srcSet="/assets/images/video-thumb-430.webp 430w, /assets/images/video-thumb.webp 770w"
-                        sizes="(max-width: 991px) 100vw, 430px"
-                      />
                       <img
-                        src="/assets/images/video-thumb.jpg"
-                        alt="Curriculum Solutions & Academic Career Pathways"
-                        width={770}
-                        height={470}
+                        src="/assets/images/curriculum-classroom.png"
+                        alt="Illustration of students working on school exercises"
+                        width={1536}
+                        height={1024}
                         loading="lazy"
                         decoding="async"
                         style={{
@@ -1121,48 +1116,6 @@ export const HomePage: React.FC<HomePageProps> = () => {
                     }}
                   >
                     <i
-                      className="fa fa-ship"
-                      style={{
-                        fontSize: "28px",
-                        color: "#38bdf8",
-                        marginBottom: "15px",
-                      }}
-                    ></i>
-                    <h4
-                      style={{
-                        fontSize: "18px",
-                        fontWeight: 700,
-                        color: "#fff",
-                        marginBottom: "10px",
-                      }}
-                    >
-                      Global Cruise & Hotel Placement
-                    </h4>
-                    <p
-                      style={{
-                        fontSize: "13px",
-                        color: "#cbd5e1",
-                        lineHeight: "1.7",
-                        margin: 0,
-                      }}
-                    >
-                      Direct recruitment ties with international luxury cruise
-                      lines and leading 5-star hotel chains.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="col-md-6 mb-3">
-                  <div
-                    style={{
-                      background: "rgba(255,255,255,0.06)",
-                      padding: "25px",
-                      borderRadius: "14px",
-                      height: "100%",
-                      border: "1px solid rgba(255,255,255,0.1)",
-                    }}
-                  >
-                    <i
                       className="fa fa-briefcase"
                       style={{
                         fontSize: "28px",
@@ -1394,8 +1347,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
                   Everything You Need to <em>Know</em>
                 </h4>
                 <p>
-                  Find quick answers to common queries regarding our hospitality
-                  academy, degree admissions, and school solutions.
+                  Find quick answers about degree admissions and school learning programs.
                 </p>
               </div>
             </div>

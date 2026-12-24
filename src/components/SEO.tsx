@@ -7,9 +7,6 @@ export const SEO: React.FC<SEOProps> = ({
   description = "",
   keywords = [
     "Future Edu Group",
-    "Tourism and Hospitality",
-    "Hotel Management",
-    "Cruise Careers",
     "Degree Admissions",
     "Working Professionals",
     "IIT Foundation",
@@ -18,7 +15,7 @@ export const SEO: React.FC<SEOProps> = ({
   ],
   canonicalPath = "/",
   ogType = "website",
-  ogImage = "/assets/images/templatemo-eduwell.png",
+  ogImage = "/assets/images/logos/logo_2.png",
   schema,
 }) => {
   const safeTitle = title || SITE_CONFIG.name;
@@ -27,7 +24,7 @@ export const SEO: React.FC<SEOProps> = ({
     : `${safeTitle} | ${SITE_CONFIG.name}`;
 
   const canonicalUrl = `${SITE_CONFIG.siteUrl}${canonicalPath === "/" ? "" : canonicalPath || ""}`;
-  const safeOgImage = ogImage || "/assets/images/templatemo-eduwell.png";
+  const safeOgImage = ogImage || "/assets/images/logos/logo_2.png";
   const fullImageUrl = safeOgImage.startsWith("http")
     ? safeOgImage
     : `${SITE_CONFIG.siteUrl}${safeOgImage}`;
@@ -136,7 +133,7 @@ export function generateSSRHead(props: SEOProps): string {
     ? safeTitle
     : `${safeTitle} | ${SITE_CONFIG.name}`;
   const canonicalUrl = `${SITE_CONFIG.siteUrl}${props.canonicalPath === "/" ? "" : props.canonicalPath || ""}`;
-  const safeOgImage = props.ogImage || "/assets/images/templatemo-eduwell.png";
+  const safeOgImage = props.ogImage || "/assets/images/logos/logo_2.png";
   const fullImageUrl = safeOgImage.startsWith("http")
     ? safeOgImage
     : `${SITE_CONFIG.siteUrl}${safeOgImage}`;
@@ -144,7 +141,6 @@ export function generateSSRHead(props: SEOProps): string {
     props.keywords || [
       "Future Edu Group",
       "Education",
-      "Tourism and Hospitality",
       "IIT Foundation",
       "AI English Lab",
     ]

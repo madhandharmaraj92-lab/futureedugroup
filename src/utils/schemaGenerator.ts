@@ -7,7 +7,7 @@ export function getOrganizationSchema() {
     "@id": `${SITE_CONFIG.siteUrl}/#organization`,
     name: SITE_CONFIG.name,
     url: SITE_CONFIG.siteUrl,
-    logo: `${SITE_CONFIG.siteUrl}/assets/images/templatemo-eduwell.png`,
+    logo: `${SITE_CONFIG.siteUrl}/assets/images/logos/logo_2.png`,
     description: SITE_CONFIG.description,
     email: SITE_CONFIG.email,
     telephone: SITE_CONFIG.phone,
@@ -67,7 +67,7 @@ export function getFAQSchema(faqs = FAQS) {
 export function getCourseSchema(
   name: string,
   description: string,
-  providerName: string = "Future Academy of Tourism & Hospitality",
+  providerName: string = "Future Edu Solutions",
 ) {
   return {
     "@context": "https://schema.org",

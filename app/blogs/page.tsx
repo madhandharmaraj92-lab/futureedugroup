@@ -5,7 +5,7 @@ import { BlogsPage } from '../../src/views/BlogsPage';
 
 export const metadata = createPageMetadata({
   title: 'Education Insights & Articles | Future Edu Group',
-  description: 'Read Future Edu Group articles covering education, hospitality careers, higher education, STEM, and AI-enabled learning.',
+  description: 'Read Future Edu Group articles covering education, higher education, STEM, and AI-enabled learning.',
   path: '/blogs',
 });
 

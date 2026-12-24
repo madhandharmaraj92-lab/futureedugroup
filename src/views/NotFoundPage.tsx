@@ -78,7 +78,7 @@ export const NotFoundPage: React.FC = () => {
                   Return to Home
                 </Link>
                 <Link
-                  to="/tourism-hospitality"
+                  to="/gen-learning-solutions"
                   style={{
                     padding: "12px 24px",
                     borderRadius: "25px",
@@ -89,7 +89,7 @@ export const NotFoundPage: React.FC = () => {
                     fontWeight: 600,
                   }}
                 >
-                  Hospitality Academy
+                  Future Gen Classes
                 </Link>
                 <Link
                   to="/edu-solutions"

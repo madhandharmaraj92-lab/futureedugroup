@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = await getStaticBlog(slug);
   const title = post?.meta_title || post?.title || 'Education Article | Future Edu Group';
   const description = post?.meta_description || post?.excerpt || 'Read education insights from Future Edu Group.';
-  const image = post?.thumbnail || '/assets/images/templatemo-eduwell.png';
+  const image = post?.thumbnail || '/assets/images/logos/logo_2.png';
 
   return {
     title,

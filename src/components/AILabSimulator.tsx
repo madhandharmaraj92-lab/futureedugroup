@@ -11,10 +11,10 @@ interface PromptItem {
 const SAMPLE_PROMPTS: PromptItem[] = [
   {
     id: "1",
-    category: "Hospitality & Greetings",
+    category: "Greetings & Conversation",
     sentence:
-      "Welcome to the Grand Horizon Resort. How may I assist you today?",
-    phonetics: "/ˈwɛlkəm tu ðə ɡrænd həˈraɪzən rɪˈzɔːrt/",
+      "Welcome to our school. How may I help you today?",
+    phonetics: "/ˈwɛlkəm tu ˈaʊər skuːl/",
     level: "B1 Intermediate",
   },
   {

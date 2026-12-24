@@ -30,9 +30,7 @@ export const Footer: React.FC = () => {
                   textTransform: "uppercase",
                 }}
               >
-                <span>
-                  FUTURE<span style={{ color: "#0284c7" }}>EDU</span>GROUP
-                </span>
+                <img src="/assets/images/logos/logo_2.png" alt="Future Edu Solutions" width="126" height="126" style={{ objectFit: "contain", background: "#fff", borderRadius: "10px", padding: "6px" }} />
               </Link>
             </div>
             <p
@@ -314,7 +312,7 @@ export const Footer: React.FC = () => {
             <div
               style={{ fontSize: "14px", lineHeight: "1.7", color: "#b5b8c7" }}
             >
-              <p style={{ marginBottom: "12px" }}>
+              <p style={{ marginBottom: "12px", color: "#d4deed" }}>
                 <i
                   className="fa fa-map-marker"
                   style={{ color: "#38bdf8", marginRight: "10px" }}
@@ -323,7 +321,7 @@ export const Footer: React.FC = () => {
                 {SITE_CONFIG.register_office.city},{" "}
                 {SITE_CONFIG.register_office.state}
               </p>
-              <p style={{ marginBottom: "12px" }}>
+              <p style={{ marginBottom: "12px", color: "#d4deed" }}>
                 <i
                   className="fa fa-map-marker"
                   style={{ color: "#38bdf8", marginRight: "10px" }}

@@ -1,11 +1,13 @@
 import { DivisionInfo, ProgramItem, TestimonialItem, FAQItem } from "../types";
 
+export const GENLEARNING_PORTAL_URL = "https://genlearning.futureedugroup.in";
+
 export const SITE_CONFIG = {
   name: "Future Edu Group",
   siteUrl: "https://futureedugroup.in",
   tagline: "Empowering Education. Enabling Careers. Building Futures.",
   description:
-    "Future Edu Group is an integrated education ecosystem offering world-class Tourism & Hospitality training, Higher Education degree admissions & guidance, and cutting-edge K-12 STEM & AI Language Lab school solutions.",
+    "Future Edu Group supports higher education admissions and school learning through Future Edu Solutions and Future Gen Classes.",
   email: "info@futureedugroup.in",
   phone: "+91 96327 62017",
   whatsapp: "+91 96327 62017",
@@ -43,24 +45,6 @@ export const SITE_CONFIG = {
 
 export const DIVISIONS: DivisionInfo[] = [
   {
-    id: "tourism-hospitality",
-    title: "Future Academy of Tourism and Hospitality Management",
-    shortName: "Tourism & Hospitality",
-    tagline: "Learn. Experience. Explore. Build a Global Career.",
-    description:
-      "Career-focused institution dedicated to preparing students for exciting opportunities in the rapidly growing hospitality, tourism and travel industries.",
-    icon: "/assets/images/service-icon-01.png",
-    path: "/tourism-hospitality",
-    badge: "Global Placements",
-    color: "#0284c7",
-    features: [
-      "Practical Learning & Real-World Scenarios",
-      "Professional Grooming & Workplace Etiquette",
-      "English Communication & Personality Development",
-      "Placement Support & Employer Connections",
-    ],
-  },
-  {
     id: "edu-solutions",
     title: "Future Edu Solutions",
     shortName: "Higher Education",
@@ -80,7 +64,7 @@ export const DIVISIONS: DivisionInfo[] = [
   },
   {
     id: "gen-learning-solutions",
-    title: "Future Gen Learning Solutions",
+    title: "Future Gen Classes",
     shortName: "School Solutions",
     tagline:
       "Empowering Schools. Enhancing Learning. Preparing Future-Ready Students.",
@@ -100,71 +84,6 @@ export const DIVISIONS: DivisionInfo[] = [
 ];
 
 export const PROGRAMS: ProgramItem[] = [
-  {
-    id: "hospitality-management",
-    title: "Professional Diploma in Tourism & Hospitality Management",
-    division: "tourism",
-    duration: "1 Year / 6 Months Fast-Track",
-    mode: "Classroom + Practical Labs + Paid Internship",
-    certification: "Industry & Global Hospitality Certified",
-    highlights: [
-      "Front Office Operations & PMS Systems",
-      "Food & Beverage Service & Mixology Basics",
-      "Luxury Housekeeping & Property Management",
-      "Guest Relations & Cross-Cultural Grooming",
-    ],
-    description:
-      "Designed to transform students into job-ready professionals equipped for 5-star hotel brands, luxury resorts, and high-end restaurant chains.",
-    curriculum: [
-      "Hospitality Fundamentals & Protocol",
-      "Front Office Operations & Reservation Software",
-      "Food & Beverage Service Techniques",
-      "Beverage Knowledge & Banquet Operations",
-      "Housekeeping Operations & Inventory Management",
-      "Professional Grooming & Conversational Fluency",
-    ],
-    careerProspects: [
-      "Front Desk Executive",
-      "F&B Guest Service Associate",
-      "Hospitality Supervisor",
-      "Resort Operations Associate",
-      "Guest Relations Executive",
-    ],
-    iconName: "Hotel",
-    image: "/assets/images/courses-01.jpg",
-  },
-  {
-    id: "cruise-aviation-careers",
-    title: "International Cruise & Aviation Hospitality",
-    division: "tourism",
-    duration: "6 Months Intensive",
-    mode: "Simulation Lab + Interview Bootcamps",
-    certification: "Global Maritime & Airline Hospitality Prep",
-    highlights: [
-      "Cruise Line Onboard Services & Safety Basics",
-      "Aviation In-Flight Service & Ground Operations",
-      "International Passenger Handling & Etiquette",
-      "Mock Assessment & Direct Placement Drives",
-    ],
-    description:
-      "Specialized intensive program for candidates aspiring to work aboard international cruise liners and aviation hospitality sectors worldwide.",
-    curriculum: [
-      "Cruise Ship Industry Overview & Onboard Roles",
-      "Aviation Passenger Handling & Boarding Protocols",
-      "Safety, Sanitation & Customer Care Standards",
-      "International Accents & Customer Relations",
-      "Maritime & Airline Interview Preparation",
-    ],
-    careerProspects: [
-      "Cruise Line F&B Staff",
-      "Cruise Hospitality Associate",
-      "Airline Ground Staff",
-      "Airport Lounge Host",
-      "In-Flight Crew Support",
-    ],
-    iconName: "Plane",
-    image: "/assets/images/courses-02.jpg",
-  },
   {
     id: "ug-degrees",
     title: "Undergraduate Degree Programs (UG)",
@@ -193,7 +112,7 @@ export const PROGRAMS: ProgramItem[] = [
       "Pathway to MBA / MCA / Masters",
     ],
     iconName: "GraduationCap",
-    image: "/assets/images/courses-03.jpg",
+    image: "/assets/images/program-undergraduate.png",
   },
   {
     id: "pg-degrees",
@@ -223,7 +142,7 @@ export const PROGRAMS: ProgramItem[] = [
       "Entrepreneurship & Global Opportunities",
     ],
     iconName: "Award",
-    image: "/assets/images/courses-04.jpg",
+    image: "/assets/images/program-postgraduate.png",
   },
   {
     id: "iit-foundation",
@@ -252,7 +171,7 @@ export const PROGRAMS: ProgramItem[] = [
       "Strong Analytical & Mathematical Aptitude",
     ],
     iconName: "BookOpen",
-    image: "/assets/images/team-member-01.jpg",
+    image: "/assets/images/program-foundation.png",
   },
   {
     id: "ai-english-lab",
@@ -281,20 +200,11 @@ export const PROGRAMS: ProgramItem[] = [
       "Excellent Campus Placement & Interview Readiness",
     ],
     iconName: "Mic",
-    image: "/assets/images/team-member-02.jpg",
+    image: "/assets/images/program-english.png",
   },
 ];
 
 export const TESTIMONIALS: TestimonialItem[] = [
-  {
-    id: "1",
-    quote:
-      "The rigorous practical hospitality training, grooming sessions, and cruise line interview workshops gave me the exact skills to clear my interview. I am now working onboard an international luxury cruise liner!",
-    name: "Rahul Sharma",
-    role: "F&B Operations Associate",
-    organization: "International Cruise Line",
-    rating: 5,
-  },
   {
     id: "2",
     quote:
@@ -313,36 +223,35 @@ export const TESTIMONIALS: TestimonialItem[] = [
     organization: "Sri Chaitanya Public School",
     rating: 5,
   },
-  {
-    id: "4",
-    quote:
-      "From front office simulations to table setting protocols, Future Academy gave me hands-on confidence. I received placement offers from two 5-star hotel chains before graduation.",
-    name: "Ananya Varma",
-    role: "Front Desk Executive",
-    organization: "Taj Hotels & Resorts",
-    rating: 5,
-  },
+
 ];
 
 export const FAQS: FAQItem[] = [
   {
+    category: "Gen Learning",
+    question: "What can students do in Gen Learning?",
+    answer: "Students can access learning materials, videos and practice tests through Gen Learning. Available content and features depend on their account and institution.",
+  },
+  {
+    category: "Gen Learning",
+    question: "How do practice tests work?",
+    answer: "Students can choose a subject or topic, answer practice questions at their own pace and review their answers and available explanations after completing a session.",
+  },
+  {
+    category: "Aptitude Exam",
+    question: "How do students access an assigned aptitude exam?",
+    answer: "Eligible students can open an assigned exam from their student dashboard. Invited guests should use the link and instructions provided by their institution.",
+  },
+  {
+    category: "Aptitude Exam",
+    question: "What happens during the aptitude exam?",
+    answer: "The exam displays its assigned duration and instructions before starting. Students can navigate questions and mark them for review; answers are saved as they work. The exam closes when its allotted time ends.",
+  },
+  {
     category: "General",
     question: "What is Future Edu Group?",
     answer:
-      "Future Edu Group is a multi-disciplinary educational group operating across three specialized verticals: Future Academy of Tourism & Hospitality (vocational hospitality careers), Future Edu Solutions (higher education admissions and degree counselling), and Future Gen Learning Solutions (K-12 school STEM curriculum and AI English Language Labs).",
-  },
-  {
-    category: "Tourism & Hospitality",
-    question:
-      "What are the career opportunities after completing the Tourism & Hospitality program?",
-    answer:
-      "Graduates can pursue rewarding global careers in 5-Star Luxury Hotels, Resorts, International Cruise Liners, Commercial Airlines, Airport Ground Services, Event Management Companies, and Luxury F&B Chains. Our dedicated placement cell assists with résumé building, grooming, and direct recruitment interviews.",
-  },
-  {
-    category: "Tourism & Hospitality",
-    question: "What is the eligibility criteria for the Hospitality Academy?",
-    answer:
-      "Candidates who have completed 10+2 (Intermediate / Higher Secondary) from any recognized board in any stream are eligible. Passion for guest service, basic English communication skills, and a positive mindset are the key qualifications.",
+      "Future Edu Group supports learners through Future Edu Solutions for higher education guidance and Future Gen Classes for school learning programs.",
   },
   {
     category: "Higher Education",

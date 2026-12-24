@@ -146,12 +146,14 @@ export const EduSolutionsPage: React.FC<EduSolutionsPageProps> = () => {
 
             <div className="col-lg-6 text-center">
               <img
-                src="/assets/images/team-member-02.jpg"
-                alt="Future Edu Solutions Career & Degree Guidance"
+                src="/assets/images/degree-guidance-intro.png"
+                alt="Illustration of students discussing university admissions"
                 style={{
                   maxWidth: "100%",
                   maxHeight: "360px",
-                  width: "auto",
+                  width: "100%",
+                  objectFit: "cover",
+                  borderRadius: "16px",
                   display: "inline-block",
                   filter: "drop-shadow(0 15px 30px rgba(2, 132, 199, 0.15))",
                 }}

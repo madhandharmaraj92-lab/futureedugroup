@@ -8,11 +8,11 @@ import { getOrganizationSchema } from '../src/utils/schemaGenerator';
 export const metadata: Metadata = {
   metadataBase: new URL('https://futureedugroup.in'),
   title: 'Future Edu Group | Empowering Education. Enabling Careers. Building Futures.',
-  description: 'Future Edu Group provides tourism and hospitality training, higher education guidance, and K-12 learning solutions.',
+  description: 'Future Edu Group provides higher education guidance and school learning solutions.',
   icons: {
-    icon: '/assets/images/logos/logo.jpg',
-    shortcut: '/assets/images/logos/logo.jpg',
-    apple: '/assets/images/logos/logo.jpg',
+    icon: '/assets/images/logos/logo_2.png',
+    shortcut: '/assets/images/logos/logo_2.png',
+    apple: '/assets/images/logos/logo_2.png',
   },
 };
 
@@ -21,7 +21,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" data-scroll-behavior="smooth">
       <head>
         <JsonLd data={getOrganizationSchema()} id="organization-schema" />
-        <link rel="icon" type="image/jpeg" href="/assets/images/logos/logo.jpg" />
+        <link rel="icon" type="image/png" href="/assets/images/logos/logo_2.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
